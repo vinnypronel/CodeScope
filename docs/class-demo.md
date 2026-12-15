@@ -7,6 +7,8 @@
 3. Choose **Start your learning journey → Explore the demo**. This path works without a database or school network access to Supabase. Keep the terminal running.
 4. Open this walkthrough and the backup screenshots on the presentation laptop before class.
 
+For a silent backup walkthrough, open [the recorded demo](demo-recording.webm) in a browser. It shows a fresh student entering the demo, completing Variables, and opening achievements. To regenerate it while CodeScope is running, use `npm run record:demo`.
+
 ## Five-minute walkthrough
 
 | Time | Action | What the audience should see |
