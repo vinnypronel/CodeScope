@@ -28,3 +28,28 @@ Show slides **1, 2, 3, 4, 7, 8, and 10**, then spend about 90 seconds in the app
 2. Open the slides and app before projection. Keep the silent `docs/demo-recording.webm` and screenshots ready if the live app stalls.
 3. Do not project `.env.test-accounts.local` or type account passwords where the class can see them. The local demo needs no account or network connection.
 4. Speak to the verified results. The assignment's rubric grades the paper separately, and the template says a narrated video, slides, and paper must also be submitted.
+
+## Two-minute practice for anyone who has not used the app
+
+1. In a private browser window, open `http://127.0.0.1:3127`. Select **Start your learning journey**, then **Explore the demo**. This uses browser storage and needs no password.
+2. Select **Beginner**. The dashboard appears. Select **Let’s start learning** to open Variables. If the tour appears, select **Close tour**.
+3. Point to the highlighted Java line and the value card. The first question asks for the value of `coins`; the correct answer is `5`. For the presentation, type `99` and select **Check answer**. Read the hint, then select **Check answer** again to show the explanation. Select **Next step**.
+4. Use **Sign out** to return to the welcome screen. Demo progress stays in that browser. Open a *new private window* when you want a clean start.
+
+If a click looks different, follow the label visible on screen. Do not improvise a feature that is not shown.
+
+## Likely questions and direct answers
+
+| Question | Answer |
+| --- | --- |
+| Does it compile or run arbitrary Java? | No. It guides students through prepared Java examples and their execution events. |
+| How many lessons work? | Four complete guided lessons: Variables, If/else, Loops, and Methods. |
+| Where does progress go? | Demo progress stays in browser storage. Signed-in student progress goes to Supabase. |
+| Can one student see another's progress? | The database uses row level security. Two confirmed test accounts passed cross-account read and write checks. |
+| What tests actually ran? | Ten logic tests and eight browser tests passed; the browser suite includes accessibility checks. See `docs/verification.md` for the exact cases. |
+| What is still incomplete? | Public email confirmation, a second-device check, a representative beginner usability session, hosted deployment, the final paper, and a narrated video. |
+| Who built which part? | Answer from your own work records. The speaker assignments in this guide are only for presenting. |
+
+## If the demo fails
+
+Refresh once. If the page stays on **Opening CodeScope…**, run `Start-CodeScope.cmd` again. If that does not recover promptly, play `docs/demo-recording.webm` or use the screenshots in `docs/screenshots`; describe the recording as a silent backup. Continue the talk instead of troubleshooting at the podium.
