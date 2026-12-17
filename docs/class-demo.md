@@ -9,16 +9,9 @@
 
 For a silent backup walkthrough, open [the recorded demo](demo-recording.webm) in a browser. It shows a fresh student entering the demo, completing Variables, and opening achievements. To regenerate it while CodeScope is running, use `npm run record:demo`.
 
-## Six-minute presentation and speaker handoff
+## Presentation and speaker handoff
 
-| Time | Speaker | Action | What the audience should see |
-| --- | --- | --- | --- |
-| 0:00–0:30 | Vinny | Introduce the team, course, and CodeScope on slide 1. | The audience knows what the software teaches. |
-| 0:30–2:00 | Jianny | Present the learning problem and the guided event flow on slides 2–3. | A highlighted line, current values, and a question explain one Java event. |
-| 2:00–3:30 | Roberto | Present the four lessons and verified results on slides 4–5. Hand off to Vinny. | 10 logic tests, 8 browser tests, and two isolated Supabase accounts. |
-| 3:30–4:15 | Vinny | Open a private browser window, enter the demo, choose Beginner, and start Variables. | The local software responds live. |
-| 4:15–5:00 | Vinny | Show the highlighted line and variable card. Enter `99` twice. | The first mistake gives a hint; the second reveals the answer. |
-| 5:00–6:30 | Vinny | Finish the lesson or show saved progress, points, and the other topics. | Progress survives refresh and the lesson catalog remains open. |
+Use the [10-slide speaker script](presentation-script.md) for the complete seven-minute version or its five-minute selection. Vinny opens and runs the demo, Jianny covers the learning flow and implementation stages, and Roberto covers architecture, testing, and remaining work.
 
 State clearly that the app runs four complete guided lessons. It does not compile arbitrary Java code. Demo progress stays on the current browser. Real accounts are connected to the CodeScope Supabase project; two confirmed users passed sign-in, saved-progress, and account-isolation checks. If the class network is reliable, you can briefly sign into the first test account and show its saved lesson. The demo route is the presentation fallback if the network is unavailable.
 
