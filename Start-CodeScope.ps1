@@ -24,9 +24,23 @@ try {
     if (-not $running.Content.Contains('CodeScope')) {
       throw "Port 3127 is being used by another application. Close it before starting CodeScope."
     }
-    if (-not $NoBrowser) { Start-Process $url }
-    Write-Host "CodeScope is already running at $url"
-    exit 0
+    $listener = Get-NetTCPConnection -LocalAddress '127.0.0.1' -LocalPort 3127 -State Listen -ErrorAction SilentlyContinue |
+      Select-Object -First 1
+    $server = if ($listener) { Get-CimInstance Win32_Process -Filter "ProcessId = $($listener.OwningProcess)" } else { $null }
+    $build = Join-Path $project '.next/BUILD_ID'
+    $isOwnProductionServer = $server -and $server.CommandLine.Contains($project) -and
+      $server.CommandLine -match '\bnext\b.*\bstart\b'
+    $buildIsNewer = $isOwnProductionServer -and (Test-Path -LiteralPath $build) -and
+      ((Get-Item -LiteralPath $build).LastWriteTimeUtc -gt
+        (Get-Process -Id $listener.OwningProcess).StartTime.ToUniversalTime())
+    if ($buildIsNewer) {
+      Stop-Process -Id $listener.OwningProcess
+      Write-Host 'Restarting CodeScope after a newer build.'
+    } else {
+      if (-not $NoBrowser) { Start-Process $url }
+      Write-Host "CodeScope is already running at $url"
+      exit 0
+    }
   }
 
   Push-Location $project

@@ -20,7 +20,7 @@ npm start -- --port 3127
 
 Port 3127 avoids another local application using port 3000.
 
-On Windows, after `npm install`, double-click `Start-CodeScope.cmd` to build, start, and open the class demo. The launcher reuses a CodeScope server already running on port 3127.
+On Windows, after `npm install`, double-click `Start-CodeScope.cmd` to build, start, and open the class demo. The launcher reuses a current CodeScope server on port 3127 and restarts it if a newer build has replaced its files.
 
 ## Enable student accounts
 
@@ -34,7 +34,7 @@ After configuring the project, verify with two test accounts: register and confi
 
 Passwords and sessions are handled by Supabase Auth. Progress writes are queued, errors remain visible, and failed saves can be retried. The database row holds level, tour completion, current traces, attempts, lesson awards, and timestamps. Points and badges are derived from completion records. This classroom app does not claim tamper-proof scoring or simultaneous multi-device conflict resolution.
 
-No Supabase project credentials were available during implementation. Registration, email confirmation, real sign-in, database policies, and cross-device persistence require verification against your configured project before release. The local demo is fully usable meanwhile.
+The CodeScope Supabase project is configured in this workspace through the Git-ignored `.env.local`. Two confirmed test users signed in, saved and reloaded progress, and could neither read nor overwrite each other's rows. The account flow also passed a browser check: one user resumed a lesson after signing out and reloading, while the other user saw no lesson from that account. A fresh clone needs its own `.env.local` values from the Supabase project. Keep `.env.test-accounts.local` private; it contains disposable test credentials and is ignored by Git.
 
 ## What is implemented
 
@@ -58,7 +58,7 @@ npm run test:e2e
 npm run build
 ```
 
-Browser tests use installed Microsoft Edge by default and start a local server on 3127. Set `CODESCOPE_TEST_BROWSER` to `chrome` or `firefox` to run the same suite there. Chrome must be installed for the Chrome run; install Playwright Firefox with `npx playwright install firefox` for the Firefox run. The suite includes automated WCAG A/AA checks on the student screens and keyboard focus checks. Run demo tests with Supabase environment values unset. Do not use a production database for automated test accounts.
+Browser tests use installed Microsoft Edge by default and start a local server on 3127. Set `CODESCOPE_TEST_BROWSER` to `chrome` or `firefox` to run the same suite there. Chrome must be installed for the Chrome run; install Playwright Firefox with `npx playwright install firefox` for the Firefox run. The suite includes automated WCAG A/AA checks on the student screens and keyboard focus checks. The eight demo browser tests passed with this workspace's Supabase settings enabled. Use only disposable accounts when testing live account storage.
 
 See `docs/verification.md` for executed results, requirement mapping, defects, and external verification still needed. Use `docs/class-demo.md` for the five-minute presentation walkthrough and fallback plan. Screenshots are in `docs/screenshots`.
 
@@ -94,4 +94,4 @@ flowchart TD
 
 ## Scope and remaining release work
 
-The local learning flow is implemented and tested. Browser tests pass in Edge, Chrome, and Firefox. The class slide deck is saved separately in Spaces, and `docs/demo-recording.webm` provides a silent backup walkthrough. To meet all first-release acceptance criteria, the remaining work is to provision Supabase, test real accounts and signed-in progress with two students, and run a representative beginner usability session. Cloud deployment and the final academic paper also remain. This implementation uses plain CSS instead of the PRD’s proposed Tailwind layer; the proposed Next.js/React/TypeScript architecture is retained. Arrays and other future topics are intentionally absent.
+The local learning flow and live account storage are implemented and tested. Browser tests pass in Edge, Chrome, and Firefox; two confirmed Supabase users passed sign-in, persistence, and isolation checks. The class slide deck is saved separately in Spaces, and `docs/demo-recording.webm` provides a silent backup walkthrough. The remaining acceptance work is a representative beginner usability session, cross-device restore, session-expiry and cloud-failure checks, cloud deployment, and the final academic paper. This implementation uses plain CSS instead of the PRD’s proposed Tailwind layer; the proposed Next.js/React/TypeScript architecture is retained. Arrays and other future topics are intentionally absent.
