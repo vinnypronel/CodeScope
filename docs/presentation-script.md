@@ -2,6 +2,27 @@
 
 This is a speaking plan for the 10-slide deck. It assigns presentation sections, not development credit. Tell the instructor honestly which project tasks each person completed if asked.
 
+## Read this first: what the software actually does
+
+CodeScope teaches a beginner to trace a **prepared Java example**. Tracing means following the program one event at a time and checking how values change. The student sees a highlighted line, predicts a value or outcome, checks the answer, and moves to the next event. The app does **not** compile Java that a student types. It has four complete lessons: Variables, If/else, Loops, and Methods.
+
+There is **no access code to enter**. The old `FR` labels on the requirements slide meant *functional requirement numbers*, not passwords or class codes. That slide now says **Account access**, **Guided lessons**, and **Saved progress**. Account access means a student can sign in, choose a level, and see the four topics. For the class demo, select **Explore the demo** and skip accounts entirely.
+
+Words you may need to explain:
+
+| Term on a slide | Say this in class |
+| --- | --- |
+| Program state | The current values of the variables, such as `coins = 5`. |
+| Event | One action in the example, such as assigning a value or checking a condition. |
+| Persistence | Progress is still there after leaving and returning. |
+| Supabase | The online service that holds student accounts and saved progress. |
+| Row level security | A database rule that lets each signed-in student access only their own progress. |
+| Sprint | A planned stage of work. Our slide describes implementation stages; do not claim meetings or formal sprint records we do not have. |
+| Logic test | A programmatic check of the learning and progress rules. |
+| Browser test | A check that clicks through the app like a student would. |
+
+The cover's `coins` code is a short illustration of tracing. Start with 5, add 3, print 8. The live Variables lesson uses a different prepared example. You do not need to write or explain Java syntax beyond this.
+
 ## Full version: about 7 minutes including the demo
 
 | Time | Speaker | Slides | What to say |
