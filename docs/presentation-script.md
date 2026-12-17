@@ -1,6 +1,6 @@
 # CodeScope class presentation script
 
-This is a speaking plan for the 10-slide deck. It assigns presentation sections, not development credit. Tell the instructor honestly which project tasks each person completed if asked.
+This is a speaking plan for the 10-slide deck. First read [project-refresher.md](project-refresher.md) for a plain-English explanation of the whole project. The assignments below are presentation sections, not development credit. Tell the instructor honestly which project tasks each person completed if asked.
 
 ## Read this first: what the software actually does
 
