@@ -1,6 +1,6 @@
 # CodeScope: project refresher for the three presenters
 
-Read this before the speaking script. It explains the project in everyday language so you can describe what is on the slides and what happens in the live demo. The short speaking plan is in [presentation-script.md](presentation-script.md).
+Read this before the speaking script. It explains the project in everyday language so you can describe the screenshots and short video on the slides. The short speaking plan is in [presentation-script.md](presentation-script.md).
 
 ## The idea in one sentence
 
@@ -46,13 +46,12 @@ The app has **four complete prepared lessons**. It does not accept a student's o
 | 1. CodeScope | The project is a Java learning website. | “We made a guided way to follow what a small Java program is doing.” |
 | 2. The problem | Beginners lose track of changing values and branches. | “Seeing the whole example at once can make it hard to tell what changed.” |
 | 3. Requirements | Students need access, guided lessons, and saved progress. | “These are the three things we built the first version around.” |
-| 4. One event at a time | The lesson connects the highlighted line, current values, and a question. | “This is the main learning loop. See the step, predict, then get an explanation.” |
-| 5. Four lessons | The four listed topics work, and completion is recorded. | “There are four complete lessons. Rewards mark completed work, and replaying does not add points again.” |
-| 6. Implementation stages | The project was built in a sequence. | “The plan moved from the basic app, to lesson interaction, to saved progress and testing.” Call these stages, not documented sprint meetings. |
-| 7. How it works | Prepared lesson content and progress rules drive the screens; saving has two modes. | “The app reads a prepared lesson, tracks the student's place, and saves that place locally or online.” |
-| 8. Tests | Several normal and error paths were checked. | “We ran 10 logic tests and 8 browser tests. We checked mistakes, blocked skipping, and separate account data.” |
-| 9. Limits | The classroom version works, while some release checks remain. | “The live lesson flow works. Public signup, another physical device, beginner feedback, and hosting still need more checking.” |
-| 10. Results | Recap the evidence and move to the live app. | “Here are the verified results. Now we will show the student experience.” |
+| 4. Student walkthrough | A 14-second recording shows the real demo path from welcome to a lesson. | “This is what a student sees when they start without an account.” |
+| 5. Learning loop | The lesson connects the highlighted line, current values, and a question. | “See the step, predict, then get an explanation.” |
+| 6. Four lessons and progress | Four topics work and completion awards points once. | “Rewards mark completed work, and replaying does not add points again.” Describe the implementation stages without claiming undocumented sprint meetings. |
+| 7. How it saves | Prepared lesson content and progress rules drive the screens; saving has two modes. | “The app tracks the student's place and saves it locally or online.” |
+| 8. Tests | Normal and error paths were checked. | “Ten logic tests and eight browser tests passed. We checked mistakes, blocked skipping, and separate accounts.” |
+| 9. Results and limits | The classroom build works while some release checks remain. | “The four lessons work. Public sign-up, another device, beginner feedback, and hosting need more checking.” |
 
 ## Words that may sound more complicated than they are
 
@@ -78,15 +77,9 @@ Use the same three-part pattern on each slide: **what the viewer is seeing, why 
 
 If you forget a technical term, use the plain-English phrase in the table above. It is fine to say “online database” instead of “Supabase” or “current values” instead of “program state.” Do not claim a feature or team contribution you cannot explain from what you saw.
 
-## Live demo in about two minutes
+## Present the screenshots and short video
 
-1. Double-click `Start-CodeScope.cmd` before class. Open `http://127.0.0.1:3127` in a private browser window.
-2. Select **Start your learning journey**, **Explore the demo**, **Beginner**, then **Let’s start learning**. Close the tour if it appears.
-3. Say: “We are in the Variables lesson. The highlighted line is the current event, and this card shows the current value.” The first value of `coins` is `5`.
-4. Type `99` and select **Check answer**. Say: “The first mistake gives a hint.” Select **Check answer** again. Say: “The second mistake shows the answer and explanation, so the student is not stuck.”
-5. Select **Next step**. Say: “Now we can advance because that question is resolved.” If there is time, finish the lesson and show the points on the dashboard.
-
-Practice the clicks once before projecting. A new private window gives you a clean demo if you need to restart.
+The nine-slide PowerPoint contains actual app screenshots, so the class presentation does not need live operation. On slide 4, Roberto clicks the embedded 14-second recording and says: “This is the real student path. We start in demo mode, choose Beginner, and open the Variables lesson.” On slide 5, point to the highlighted line, value card, and question in the screenshot. On slide 6, point to the completed lesson and points. The provided template requires a **separate narrated demo video for submission**; this short silent slide clip is a classroom visual, not that deliverable.
 
 ## Likely questions
 

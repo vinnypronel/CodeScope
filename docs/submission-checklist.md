@@ -4,7 +4,7 @@ This list follows the supplied `11 Final Project Rubric_Rev_112526.docx` and `11
 
 ## Ready for the class presentation
 
-- The 10-slide CodeScope deck covers the problem, requirements, proposed sprint sequence, architecture, tests, and final system. The cover names Vinny Pronel, Jianny Caraballo, and Roberto Tirado.
+- The 9-slide PowerPoint in `docs/CodeScope-class-presentation.pptx` covers the problem, requirements, implementation stages, architecture, tests, and final system with screenshots and an embedded silent 14-second student walkthrough. It assigns three slides each to Jianny, Roberto, and Vinny.
 - `docs/presentation-script.md` assigns speaking parts and gives full and short versions. Presenter assignments do not establish individual development contributions.
 - `Start-CodeScope.cmd` launches the local app at `http://127.0.0.1:3127`. Demo mode works without a Supabase connection. Keep `docs/demo-recording.webm` and `docs/screenshots` as backups.
 - Source, README, tests, requirements traceability, architecture summary, screenshots, and defect notes are in the repository.

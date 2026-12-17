@@ -373,7 +373,6 @@ export default function Home() {
           </span>
           <span className="pill">{l.level}</span>
         </div>
-        <span className="eyebrow">{l.topic}</span>
         <h3>{l.title}</h3>
         <p>{l.goal}</p>
         <div className="card-meta">
@@ -539,9 +538,6 @@ export default function Home() {
             <>
               <div className="welcome-hero">
                 <div>
-                  <span className="eyebrow green">
-                    SMALL STEPS. REAL UNDERSTANDING.
-                  </span>
                   <h1>
                     Make code
                     <br />
@@ -618,7 +614,6 @@ export default function Home() {
               <span className="topic-icon topic-0">
                 <GraduationCap />
               </span>
-              <span className="eyebrow green">YOUR NEXT CHAPTER</span>
               <h1>
                 {authMode === "signup"
                   ? "Let’s make code click."
@@ -696,7 +691,6 @@ export default function Home() {
           )}
           {screen === "level" && (
             <section className="level-page">
-              <span className="eyebrow green">MAKE YOURSELF AT HOME</span>
               <h1>Where would you like to begin?</h1>
               <p>
                 This helps us find your next lesson. You can change it anytime.
@@ -742,15 +736,10 @@ export default function Home() {
             <>
               <div className="page-heading">
                 <div>
-                  <span className="eyebrow">
-                    {screen === "dashboard"
-                      ? "A GOOD DAY TO LEARN SOMETHING"
-                      : "YOUR JAVA TOOLKIT"}
-                  </span>
                   <h1>
                     {screen === "dashboard"
-                      ? "Small steps. Big “aha!” moments."
-                      : "Find your next “aha!”"}
+                      ? "Continue learning Java."
+                      : "Explore Java lessons."}
                   </h1>
                   <p>
                     {screen === "dashboard"
@@ -766,11 +755,6 @@ export default function Home() {
                 <>
                   <section className="dashboard-hero">
                     <div>
-                      <span className="eyebrow green">
-                        {continueLesson
-                          ? "PICK UP WHERE YOU LEFT OFF"
-                          : "YOUR NEXT SMALL STEP"}
-                      </span>
                       <h2>
                         {continueLesson?.title ??
                           recommended.find((l) => !progress.awards[l.id])
@@ -936,9 +920,6 @@ export default function Home() {
               </button>
               <div className="lesson-heading">
                 <div>
-                  <span className="eyebrow green">
-                    {lesson.topic} · {lesson.level}
-                  </span>
                   <h1>{lesson.title}</h1>
                   <p>{lesson.goal}</p>
                 </div>
@@ -1027,7 +1008,6 @@ export default function Home() {
                   <section className="panel state-panel">
                     <div className="section-heading">
                       <h3>What’s in memory?</h3>
-                      <span className="eyebrow">AFTER THIS EVENT</span>
                     </div>
                     <div className="variables">
                       {Object.entries(step.state).map(([key, value]) => (
@@ -1058,17 +1038,10 @@ export default function Home() {
                 </div>
                 <div>
                   <section className="explanation">
-                    <span className="step-label">
-                      {String(run.step + 1).padStart(2, "0")}{" "}
-                      <span>LET’S FOLLOW THE CODE</span>
-                    </span>
                     <h2>{step.title}</h2>
                     <p>{step.explanation}</p>
                   </section>
                   <section className="panel question-panel">
-                    <span className="eyebrow green">
-                      YOUR TURN · {step.question.type}
-                    </span>
                     <h3>{step.question.prompt}</h3>
                     <form
                       key={`${active}-${run.step}-${run.initial}`}
@@ -1184,7 +1157,6 @@ export default function Home() {
               <span className="completion-icon">
                 <Trophy size={36} />
               </span>
-              <span className="eyebrow green">ONE MORE THING THAT CLICKS</span>
               <h1>Look how far you’ve come.</h1>
               <p>
                 You completed <strong>{lesson.title}</strong>.
@@ -1249,9 +1221,6 @@ export default function Home() {
             <>
               <div className="page-heading">
                 <div>
-                  <span className="eyebrow green">
-                    PROGRESS WORTH CELEBRATING
-                  </span>
                   <h1>Your little milestones.</h1>
                   <p>
                     {summary.points} points earned. Every lesson adds to your
@@ -1328,7 +1297,6 @@ export default function Home() {
             <span className="topic-icon topic-0">
               <Lightbulb />
             </span>
-            <span className="eyebrow green">QUICK TOUR · {tour + 1} OF 3</span>
             <h2 id="tour-title">{tourSteps[tour][0]}</h2>
             <p>{tourSteps[tour][1]}</p>
             <button
